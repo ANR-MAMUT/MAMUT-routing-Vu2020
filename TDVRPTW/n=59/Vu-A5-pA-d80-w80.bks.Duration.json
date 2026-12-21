@@ -1,10 +1,9 @@
 {
     "instance_name": "Vu-A5-pA-d80-w80",
     "routes": [
-        [2, 38, 31],
         [6, 13, 53, 4, 11, 24],
         [7],
-        [9],
+        [9, 2, 38, 31],
         [10],
         [18, 36, 50],
         [27, 46],
@@ -17,44 +16,30 @@
         [48, 16, 47, 15, 44, 26, 51],
         [54, 30, 59, 8, 55]
     ],
-    "cost": 1631.8570758717633,
+    "cost": 1631.857075871763,
     "metadata": {
-        "source": "kayros lera BPC exact solve (HiGHS backend) \u2014 four independent runs (cold/warm starts x two labeling modes) agreeing on the value, each with exact-pricing iterations audited; recorded as a best-known solution (optimality stamping is handled separately)",
-        "validated_by": "mamut-routing-lib",
-        "route_durations": [66.17999999999984, 164.7480860760211, 19.38000000000011, 24.300000000000182, 18.780860215053767, 81.99782608695648, 82.32891705069122, 76.50243582476979, 130.99380673090351, 239.98647058823508, 151.36248012718605, 65.86287433151993, 159.8900000000001, 230.23536563958902, 119.30795320083712],
-        "route_departure_times": [1176.83, 555.1190476190476, 1337.31, 1080.85, 34.55913978494624, 471.35, 217.90322580645162, 0.0, 8.363336126239348, 1046.8235294117646, 271.8807631160572, 950.4142857142857, 1258.39, 839.2229873015874, 681.3349039420201],
+        "source": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
         "authors": "Florian Rascoussier (0nyr)",
-        "validated_cost": 1631.8570758717633,
-        "validated_num_routes": 15,
-        "date": "2026-07-10T20:47:29",
+        "validated_cost": 1631.857075871763,
+        "validated_num_routes": 14,
         "standard": {
             "profile": "td-binary64-exact-v1",
             "objective": "Duration",
-            "num_routes": 15,
-            "routes_sha256": "758554fcae37d83e0a867a0285c87cdff06c04d10a450a3422a6348934ef5129",
+            "num_routes": 14,
+            "routes_sha256": "48a0bcd666d39f3acd094021980716c691edc74f78e9c3abaae7815b8aae97aa",
             "authoritative_cost": {
-                "numerator": "28638686582772775622190855271511608818169602697957227180166690149255942363323955724731245944931861496621996631168885654074550995891866842854518970738675802654818822737579078524662006420317044178084652166514046200304880673527333943601922917239144422517264021445834749865359835924416635204810825376590323133338841906278926253888891476119340878251127468732471",
+                "numerator": "28638686582772771631839295400265176362580841870814386835553721341968839325634861677509075006269691020689186544107124322233496332925634561512808783080851929016543925939486600372763663603590346939281582663163124118594475226168024443758822345751251223975435833533710808955209703366477494889755705986801518798817139171559056210935473983797737639812938592956471",
                 "denominator": "17549751755970139543709108940982010274202277960504080623646163880293056003919539859646984370603324597916072686845530388480718967046861185408823733468780116284258301852379584190884610750158138544898447801486651887475679471703838117220022258642056719204462316844837287355198993279197714832346842887217004140089195564422098551831940824411063220860616704000"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-gmp-compose",
-                "implementation_sha256": "e74c3cf2062d560ef164ff38b83135a20103a15bec639f3abd1d897508ed87c2",
-                "runtime": "CPython 3.12.12",
+                "implementation_sha256": "2985cf3ce6dde6a5c91a85adfa5cdd962bd66e2adf6afe8618f0f1b1399793a5",
+                "runtime": "CPython 3.13.12",
                 "verification_status": "incumbent-verified"
             },
             "route_evaluations": [
-                {
-                    "duration": {
-                        "numerator": "145531359052431",
-                        "denominator": "2199023255552"
-                    },
-                    "departure_time": {
-                        "numerator": "646969134457815",
-                        "denominator": "549755813888"
-                    }
-                },
                 {
                     "duration": {
                         "numerator": "276747798374724339156000370250777457382103900485127515621362417797815811002071634627",
@@ -77,12 +62,12 @@
                 },
                 {
                     "duration": {
-                        "numerator": "26718132554957",
-                        "denominator": "1099511627776"
+                        "numerator": "397935248324689",
+                        "denominator": "4398046511104"
                     },
                     "departure_time": {
-                        "numerator": "2376814285763379",
-                        "denominator": "2199023255552"
+                        "numerator": "5068880545442693",
+                        "denominator": "4398046511104"
                     }
                 },
                 {
@@ -199,6 +184,18 @@
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "e89ddd2acc74a7119082a45ebed61f2de70a35219adcb7bfe88b6ee2de07c59b"
+        },
+        "date": "2026-12-21T01:15:52",
+        "optimality": {
+            "status": "solver-reported-optimal",
+            "target_profile": "td-binary64-exact-v1",
+            "solver": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
+            "campaign": "s147 Duration time_limit_s=14400 memory_limit_mib=16000 backward_bound=0 mamut=0.13.0",
+            "evidence": {
+                "path": "evidence/9653cde93c8ab5095987cf09b4a045322a97c9ee12c434033432c722b7c4c2b4/3a7b561569c8d03785f9c94da0d0698e2949a5cc18536858798d1c95ae2d9cd0.json",
+                "sha256": "dbe0cf66918f1892bca30c99f83b16290b967426447cb3873e8a4a237ab7da02",
+                "scope": "file"
+            }
         }
     },
     "objective_function": "Duration"

@@ -2,6 +2,12 @@
 
 All notable changes to the Vu2020 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2026-12-21. Duration optimality proofs
+
+Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 164 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 155 records with equal exact cost retain their routes and attribution. A strict decrease in the authoritative fraction changed 9 records. These differences are below 1e-12 benchmark time units.
+
+Each record links to a family-relative receipt through `metadata.optimality.evidence`. Verify its SHA-256 digest, download the [ledger archive](https://github.com/ANR-MAMUT/MAMUT-routing-Vu2020/releases/tag/kayros-2.0.0-proofs) from `archive.url` and check `archive.sha256`. Extract `member`, check its digest against `proof_sha256` and run `kayros_ledger_verify` on that file. The receipt gives both witness digests when the stored and replayed routes differ.
+
 ## 2026-11-25: optimality claims withdrawn from edition r1
 
 - The 165 solver-reported optimality claims (`metadata.optimality`) of this family's best-known solutions are withdrawn, all 165 in TDVRPTW. They targeted the historical `td-fold/1` evaluation of earlier Kayros versions, not the `td-binary64-exact-v1` profile of edition `r1`. New claims will be derived with Kayros 2.0 under `td-binary64-exact-v1`.

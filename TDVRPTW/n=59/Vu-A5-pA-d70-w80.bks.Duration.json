@@ -177,6 +177,17 @@
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "5431ece549fc2f8fe0e836317b7979594aa2fe903471dd280e00d3e97589e340"
+        },
+        "optimality": {
+            "status": "solver-reported-optimal",
+            "target_profile": "td-binary64-exact-v1",
+            "solver": "Kayros 2.0.0.dev0 cb9cdb3bd9fac24aac57f887d79b4b55bdf42a01 (highs)",
+            "campaign": "s147 Duration time_limit_s=14400 memory_limit_mib=16000 backward_bound=0 mamut=0.13.0",
+            "evidence": {
+                "path": "evidence/727868a34cf2cae852bb8a15837be533d45d8cb93aacbaba23be3f78908a2ea5/44b01372745bbdfec63611e07b10621dad08ed5725d904b6090b8de979139e00.json",
+                "sha256": "0c862e4e3c065071e2659e2ab8334b21acb2b605250c5fe7a056ffab44395a9f",
+                "scope": "file"
+            }
         }
     },
     "objective_function": "Duration"
